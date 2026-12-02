@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,928 · **Forks**: 656 · **Open issues**: 1,159 · **Contributors**: 54
+- **Stars**: 8,930 · **Forks**: 656 · **Open issues**: 1,161 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 89 · **Open PRs**: 1 · **Closed issues**: 1035 · **Open issues**: 124 · **Commits**: 1310
+- **Releases**: 77 · **Merged PRs**: 89 · **Open PRs**: 1 · **Closed issues**: 1035 · **Open issues**: 126 · **Commits**: 1310
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 1 | 3 | 16 | 0 |
-| last60d | 2026-10-02 | 4 | 0 | 1 | 19 | 25 | 107 |
-| 90d | 2026-09-02 | 6 | 0 | 1 | 30 | 26 | 173 |
-| last180d | 2026-06-04 | 10 | 1 | 1 | 58 | 29 | 257 |
-| 360d | 2025-12-06 | 12 | 6 | 1 | 112 | 36 | 320 |
-| last720d | 2024-12-11 | 15 | 26 | 1 | 244 | 65 | 455 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 3 | 18 | 0 |
+| last60d | 2026-10-03 | 4 | 0 | 1 | 19 | 27 | 107 |
+| 90d | 2026-09-03 | 6 | 0 | 1 | 28 | 28 | 173 |
+| last180d | 2026-06-05 | 10 | 1 | 1 | 58 | 31 | 257 |
+| 360d | 2025-12-07 | 12 | 6 | 1 | 112 | 38 | 320 |
+| last720d | 2024-12-12 | 15 | 26 | 1 | 244 | 67 | 452 |
 
 ## Release assets
 
@@ -89,17 +89,6 @@ Lowest-scoring checks:
 | [pdfcpu_0.16.4_Windows_x86_64.zip](https://github.com/pdfcpu/pdfcpu/releases/download/v0.16.4/pdfcpu_0.16.4_Windows_x86_64.zip) | 6.8 MiB | `native/win/x64` |
 | [pdfcpu_0.16.4_Windows_x86_64.zip.sbom.json](https://github.com/pdfcpu/pdfcpu/releases/download/v0.16.4/pdfcpu_0.16.4_Windows_x86_64.zip.sbom.json) | 13.4 KiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/pdfcpu). **8** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.16.4` | ✅ latest |
-| Nix unstable | `0.16.4` | ✅ latest |
-| Void | `0.16.4` | ✅ latest |
-| Alpine edge | `0.13.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for pdfcpu lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pdfcpu` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -109,4 +98,4 @@ Install metadata for pdfcpu lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:13:21Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:50:54Z._
