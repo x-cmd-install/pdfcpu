@@ -1,21 +1,10 @@
-- repo: nix_stable_25_11
+- repo: nix_stable_24_05
   srcname: pdfcpu
   visiblename: pdfcpu
-  version: 0.11.1
+  version: 0.8.0
   origversion: null
   status: outdated
-  summary: PDF processor written in Go
-  maintainers:
-    - me@doronbehar.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: pdfcpu
-  visiblename: pdfcpu
-  version: 0.10.2
-  origversion: null
-  status: outdated
-  summary: PDF processor written in Go
+  summary: A PDF processor written in Go
   maintainers:
     - me@doronbehar.com
   licenses:
@@ -53,6 +42,19 @@
   visiblename: pdfcpu
   version: 0.11.1
   origversion: 0.11.1-r8
+  status: outdated
+  summary: PDF processor written in Go
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: pdfcpu
+  binname: pdfcpu
+  visiblename: pdfcpu
+  version: 0.13.0
+  origversion: 0.13.0-r1
   status: outdated
   summary: PDF processor written in Go
   maintainers:
@@ -112,7 +114,7 @@
   binname: pdfcpu
   visiblename: print/pdfcpu
   version: 0.16.4
-  origversion: 0.16.4_1
+  origversion: 0.16.4_2
   status: newest
   summary: PDF processor written in Go
   maintainers:
@@ -141,21 +143,32 @@
     - Apache-2
   categories:
     - textproc
-- repo: nix_stable_24_05
-  srcname: pdfcpu
-  visiblename: pdfcpu
-  version: 0.8.0
-  origversion: null
-  status: outdated
-  summary: A PDF processor written in Go
-  maintainers:
-    - me@doronbehar.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_24_11
   srcname: pdfcpu
   visiblename: pdfcpu
   version: 0.9.1
+  origversion: null
+  status: outdated
+  summary: PDF processor written in Go
+  maintainers:
+    - me@doronbehar.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: pdfcpu
+  visiblename: pdfcpu
+  version: 0.10.2
+  origversion: null
+  status: outdated
+  summary: PDF processor written in Go
+  maintainers:
+    - me@doronbehar.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: pdfcpu
+  visiblename: pdfcpu
+  version: 0.11.1
   origversion: null
   status: outdated
   summary: PDF processor written in Go
@@ -169,6 +182,17 @@
   version: 0.12.1
   origversion: null
   status: outdated
+  summary: PDF processor written in Go
+  maintainers:
+    - me@doronbehar.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: pdfcpu
+  visiblename: pdfcpu
+  version: 0.16.4
+  origversion: null
+  status: newest
   summary: PDF processor written in Go
   maintainers:
     - me@doronbehar.com
