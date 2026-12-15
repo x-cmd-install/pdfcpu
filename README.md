@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,948 · **Forks**: 661 · **Open issues**: 1,165 · **Contributors**: 54
+- **Stars**: 8,947 · **Forks**: 661 · **Open issues**: 1,165 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 89 · **Open PRs**: 1 · **Closed issues**: 1036 · **Open issues**: 129 · **Commits**: 1310
+- **Releases**: 77 · **Merged PRs**: 89 · **Open PRs**: 2 · **Closed issues**: 1036 · **Open issues**: 129 · **Commits**: 1310
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 2 | 12 | 0 |
-| last60d | 2026-10-15 | 2 | 0 | 1 | 5 | 26 | 11 |
-| 90d | 2026-09-15 | 6 | 0 | 1 | 25 | 31 | 142 |
-| last180d | 2026-06-17 | 9 | 1 | 1 | 57 | 34 | 257 |
-| 360d | 2025-12-19 | 12 | 5 | 1 | 111 | 41 | 317 |
-| last720d | 2024-12-24 | 15 | 26 | 1 | 233 | 68 | 449 |
+| 30d | 2026-11-15 | 0 | 0 | 1 | 2 | 12 | 0 |
+| last60d | 2026-10-16 | 2 | 0 | 2 | 5 | 26 | 11 |
+| 90d | 2026-09-16 | 6 | 0 | 2 | 22 | 31 | 142 |
+| last180d | 2026-06-18 | 9 | 1 | 2 | 57 | 34 | 257 |
+| 360d | 2025-12-20 | 12 | 5 | 2 | 110 | 41 | 317 |
+| last720d | 2024-12-25 | 15 | 26 | 2 | 231 | 68 | 449 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for pdfcpu lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:23:13Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:38:36Z._
