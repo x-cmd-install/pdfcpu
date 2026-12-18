@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 89 · **Open PRs**: 2 · **Closed issues**: 1036 · **Open issues**: 132 · **Commits**: 1310
+- **Releases**: 77 · **Merged PRs**: 89 · **Open PRs**: 1 · **Closed issues**: 1037 · **Open issues**: 131 · **Commits**: 1310
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 1 | 2 | 15 | 0 |
-| last60d | 2026-10-18 | 2 | 0 | 2 | 5 | 29 | 11 |
-| 90d | 2026-09-18 | 6 | 0 | 2 | 22 | 34 | 142 |
-| last180d | 2026-06-20 | 9 | 1 | 2 | 57 | 37 | 257 |
-| 360d | 2025-12-22 | 12 | 5 | 2 | 110 | 44 | 317 |
-| last720d | 2024-12-27 | 15 | 26 | 2 | 231 | 71 | 449 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 2 | 15 | 0 |
+| last60d | 2026-10-19 | 2 | 0 | 1 | 5 | 29 | 11 |
+| 90d | 2026-09-19 | 6 | 0 | 1 | 23 | 33 | 142 |
+| last180d | 2026-06-21 | 9 | 1 | 1 | 58 | 36 | 257 |
+| 360d | 2025-12-23 | 12 | 5 | 1 | 111 | 43 | 317 |
+| last720d | 2024-12-28 | 15 | 26 | 1 | 232 | 70 | 449 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for pdfcpu lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:43:58Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:17:18Z._
