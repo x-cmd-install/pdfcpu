@@ -48,7 +48,7 @@ x install pdfcpu
 
 ## 流行度
 
-- **Star**: 8,952 · **Fork**: 661 · **开放 issue**: 1,168 · **贡献者**: 54
+- **Star**: 8,953 · **Fork**: 661 · **开放 issue**: 1,168 · **贡献者**: 54
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install pdfcpu
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 1 | 9 | 0 |
-| last60d | 2026-10-26 | 1 | 0 | 1 | 4 | 26 | 1 |
-| 90d | 2026-09-26 | 5 | 0 | 1 | 21 | 33 | 140 |
-| last180d | 2026-06-28 | 9 | 1 | 1 | 57 | 37 | 257 |
-| 360d | 2025-12-30 | 12 | 5 | 1 | 107 | 44 | 316 |
-| last720d | 2025-01-04 | 15 | 26 | 1 | 229 | 71 | 449 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 1 | 9 | 0 |
+| last60d | 2026-10-27 | 1 | 0 | 1 | 4 | 25 | 1 |
+| 90d | 2026-09-27 | 5 | 0 | 1 | 21 | 33 | 140 |
+| last180d | 2026-06-29 | 9 | 1 | 1 | 57 | 37 | 257 |
+| 360d | 2025-12-31 | 12 | 5 | 1 | 106 | 44 | 316 |
+| last720d | 2025-01-05 | 15 | 26 | 1 | 229 | 71 | 449 |
 
 ## Release 资产
 
@@ -89,6 +89,17 @@ x install pdfcpu
 | [pdfcpu_0.16.4_Windows_x86_64.zip](https://github.com/pdfcpu/pdfcpu/releases/download/v0.16.4/pdfcpu_0.16.4_Windows_x86_64.zip) | 6.8 MiB | `native/win/x64` |
 | [pdfcpu_0.16.4_Windows_x86_64.zip.sbom.json](https://github.com/pdfcpu/pdfcpu/releases/download/v0.16.4/pdfcpu_0.16.4_Windows_x86_64.zip.sbom.json) | 13.4 KiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/pdfcpu) 上共有 **23** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.16.4` | ✅ latest |
+| Nix unstable | `0.16.4` | ✅ latest |
+| Void | `0.16.4` | ✅ latest |
+| Alpine edge | `0.13.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 pdfcpu 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `pdfcpu` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -98,4 +109,4 @@ pdfcpu 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T05:55:16Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T05:49:40Z._
