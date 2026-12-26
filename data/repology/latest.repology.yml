@@ -1,10 +1,10 @@
-- repo: nix_stable_24_05
+- repo: nix_stable_24_11
   srcname: pdfcpu
   visiblename: pdfcpu
-  version: 0.8.0
+  version: 0.9.1
   origversion: null
   status: outdated
-  summary: A PDF processor written in Go
+  summary: PDF processor written in Go
   maintainers:
     - me@doronbehar.com
   licenses:
@@ -104,7 +104,7 @@
   binname: pdfcpu
   visiblename: pdfcpu
   version: 0.11.0
-  origversion: 0.11.0-r9
+  origversion: 0.11.0-r10
   status: outdated
   summary: Command line for PDF processing
   licenses:
@@ -143,13 +143,13 @@
     - Apache-2
   categories:
     - textproc
-- repo: nix_stable_24_11
+- repo: nix_stable_24_05
   srcname: pdfcpu
   visiblename: pdfcpu
-  version: 0.9.1
+  version: 0.8.0
   origversion: null
   status: outdated
-  summary: PDF processor written in Go
+  summary: A PDF processor written in Go
   maintainers:
     - me@doronbehar.com
   licenses:
@@ -228,6 +228,30 @@
   summary: A PDF processor written in Go
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: pdfcpu
+  binname: pdfcpu
+  visiblename: pdfcpu
+  version: 0.16.4
+  origversion: 0.16.4-1
+  status: newest
+  summary: A PDF processor written in Go.
+  maintainers:
+    - rubo@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: pdfcpu-bin
+  binname: pdfcpu-bin
+  visiblename: pdfcpu-bin
+  version: 0.16.2
+  origversion: 0.16.2-1
+  status: outdated
+  summary: A PDF processor written in Go.
+  maintainers:
+    - gromit@aur
+  licenses:
+    - Apache-2.0
 - repo: void_x86_64
   subrepo: x86_64
   srcname: pdfcpu
