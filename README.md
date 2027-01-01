@@ -30,8 +30,8 @@ Overall score: **5 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **SAST** (0/10) — no SAST tool detected
 
 ## Source
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,956 · **Forks**: 662 · **Open issues**: 1,170 · **Contributors**: 54
+- **Stars**: 8,957 · **Forks**: 662 · **Open issues**: 1,170 · **Contributors**: 54
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 1 | 10 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 1 | 4 | 26 | 0 |
-| 90d | 2026-10-02 | 4 | 0 | 1 | 20 | 35 | 107 |
-| last180d | 2026-07-04 | 9 | 1 | 1 | 55 | 39 | 221 |
-| 360d | 2026-01-05 | 12 | 5 | 1 | 106 | 46 | 316 |
-| last720d | 2025-01-10 | 15 | 24 | 1 | 225 | 72 | 447 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 1 | 8 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 4 | 26 | 0 |
+| 90d | 2026-10-03 | 4 | 0 | 1 | 20 | 35 | 107 |
+| last180d | 2026-07-05 | 9 | 1 | 1 | 55 | 39 | 221 |
+| 360d | 2026-01-06 | 12 | 4 | 1 | 105 | 45 | 316 |
+| last720d | 2025-01-11 | 15 | 24 | 1 | 225 | 72 | 447 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for pdfcpu lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:08:32Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:41:11Z._
